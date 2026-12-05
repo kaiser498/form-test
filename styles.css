@@ -28,12 +28,12 @@ body {
     border: 0.1rem solid var(--border-clr);
     border-radius: 0.3rem;
     width: 80%;
-    padding: 50px;
+    padding: 4rem;
 }
 
 .speaker-form-header {
     text-align: center;
-    margin: 40px 0;
+    margin: 3rem 0;
 }
 
 .speaker-form-header h1 {
@@ -42,7 +42,7 @@ body {
 }
 
 .speaker-form {
-    margin: 0 0 40px 0;
+    margin: 0 0 3rem 0;
 }
 
 .form-row {
@@ -72,7 +72,7 @@ body {
     font-family: "Helvetica", "Arial", sans-serif;
     font-size: 0.9rem;
 
-    border: 1px solid var(--border-clr);
+    border: 0.1rem solid var(--border-clr);
     border-radius: 0.3em;
 
     min-height: 13rem;
@@ -106,7 +106,7 @@ body {
 .legacy-form-row .radio-label {
     display: block;
     font-size: 0.9rem;
-    padding: 0 1.3rem 0 0.7rem;
+    padding: 0 0.5rem 0 0.1rem;
 }
 
 .legacy-form-row input[type='radio'] {
